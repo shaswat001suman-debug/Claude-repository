@@ -1,0 +1,33 @@
+export const SPONSOR_TIERS = [
+  { id: "title", label: "Title Sponsor", highlight: true, description: "Maximum brand ownership across the entire event ecosystem" },
+  { id: "platinum", label: "Platinum Sponsor", highlight: true, description: "Premium visibility across all event touchpoints" },
+  { id: "gold", label: "Gold Sponsor", highlight: false, description: "Strong brand presence across key event elements" },
+  { id: "silver", label: "Silver Sponsor", highlight: false, description: "Targeted visibility and brand recognition" },
+  { id: "knowledge", label: "Knowledge Partner", highlight: false, description: "Position your brand as the industry thought leadership partner" },
+  { id: "registration", label: "Registration Partner", highlight: false, description: "Brand ownership of the visitor registration touchpoint" },
+  { id: "badge", label: "Badge Partner", highlight: false, description: "Brand on every attendee badge — maximum impressions" },
+  { id: "lanyard", label: "Lanyard Partner", highlight: false, description: "Brand visibility worn by every attendee throughout the event" },
+  { id: "networking", label: "Networking Lounge Partner", highlight: false, description: "Own the networking and business meeting zone" },
+  { id: "startup-zone", label: "Startup Zone Partner", highlight: false, description: "Sponsor the innovation and startup showcase zone" },
+  { id: "awards", label: "Innovation Awards Partner", highlight: false, description: "Brand association with industry excellence recognition" },
+  { id: "digital", label: "Digital Branding Partner", highlight: false, description: "Online and digital visibility across all event platforms" },
+  { id: "visitor-bag", label: "Visitor Bag Partner", highlight: false, description: "Brand in every visitor kit and takeaway bag" },
+  { id: "media", label: "Media Partner", highlight: false, description: "Preferred media association and co-branding across event coverage" },
+  { id: "mobility", label: "Mobility Partner", highlight: false, description: "Brand ownership of VIP transport and mobility support" },
+] as const;
+
+export const SPONSOR_CATEGORY_OPTIONS = [
+  "Title Sponsor",
+  "Platinum Sponsor",
+  "Gold Sponsor",
+  "Silver Sponsor",
+  "Knowledge Partner",
+  "Registration Partner",
+  "Badge Partner",
+  "Lanyard Partner",
+  "Networking Lounge Partner",
+  "Startup Zone Partner",
+  "Innovation Awards Partner",
+  "Digital Branding Partner",
+  "Not sure yet",
+] as const;

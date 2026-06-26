@@ -1,0 +1,46 @@
+export const VISITOR_CATEGORIES = [
+  { id: "oem", label: "Automotive OEMs", description: "2W, 3W, 4W, and commercial vehicle manufacturers" },
+  { id: "ev-mfr", label: "EV Manufacturers", description: "Electric vehicle makers across all segments" },
+  { id: "battery-mfr", label: "Battery Manufacturers & Integrators", description: "Cell & pack manufacturers, BMS developers, ESS integrators" },
+  { id: "renewable", label: "Renewable Energy Developers", description: "Solar, wind, hybrid microgrid developers, and grid operators" },
+  { id: "utility", label: "Utility Companies & DISCOMs", description: "State and private utilities, energy storage solution buyers" },
+  { id: "fleet", label: "Fleet Operators & Mobility Providers", description: "Logistics, delivery, ride-hailing, and corporate/municipal fleets" },
+  { id: "government", label: "Government & Policy Stakeholders", description: "MNRE, state energy bodies, energy regulators, and municipal authorities" },
+  { id: "rd", label: "R&D Professionals & Engineers", description: "Battery researchers, system integrators, and industrial engineers" },
+  { id: "investor", label: "Investors & Venture Capitalists", description: "PE firms, angel investors, and funding agencies" },
+  { id: "consultant", label: "Consultants & Analysts", description: "Market research, technology advisors, and strategy consultants" },
+  { id: "testing", label: "Testing & Certification Bodies", description: "Safety, compliance, and certification authorities" },
+  { id: "procurement", label: "Procurement & Sourcing Professionals", description: "Sourcing managers and supply chain decision-makers" },
+  { id: "media", label: "Media & Journalists", description: "Trade media, technology media, EV and battery publications" },
+  { id: "academia", label: "Academia & Students", description: "University students, research scholars, and innovation clubs" },
+] as const;
+
+export const VISITOR_CATEGORY_OPTIONS = [
+  "Automotive OEM",
+  "EV Manufacturer",
+  "Battery Manufacturer",
+  "Renewable Energy Developer",
+  "Utility / DISCOM",
+  "Fleet Operator",
+  "Government / Policy",
+  "Investor",
+  "R&D / Engineer",
+  "Testing / Certification",
+  "Consultant / Analyst",
+  "Procurement / Sourcing",
+  "Media",
+  "Academia / Student",
+  "Other",
+] as const;
+
+export const VISIT_PURPOSES = [
+  "Source suppliers",
+  "Explore technology",
+  "Explore product showcases",
+  "Meet exhibitors",
+  "Find partners",
+  "Investment opportunities",
+  "Media coverage",
+  "Academic / research",
+  "Other",
+] as const;
